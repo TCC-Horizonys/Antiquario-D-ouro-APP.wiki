@@ -10,7 +10,7 @@
 
 ##  Importancia do Antiquario D'ouro:
 
-O Antiquário é muito mais que um catálogo: é uma ferramenta essencial para valorizar e divulgar peças raras e exclusivas, aproximando o público de itens únicos que se destacam no cenário atual de consumo em massa. Ao apresentar roupas, obras de arte, móveis e joias cuidadosamente selecionados, o aplicativo atua como um guia curado que enriquece a experiência do usuário e fortalece a apreciação pela singularidade dessas peças. Além disso, ao incentivar escolhas mais conscientes e significativas, ele contribui para a preservação cultural e para o reconhecimento do valor estético e identitário presente em cada item raro.
+### O Antiquário é muito mais que um catálogo: é uma ferramenta essencial para valorizar e divulgar peças raras e exclusivas, aproximando o público de itens únicos que se destacam no cenário atual de consumo em massa. Ao apresentar roupas, obras de arte, móveis e joias cuidadosamente selecionados, o aplicativo atua como um guia curado que enriquece a experiência do usuário e fortalece a apreciação pela singularidade dessas peças. Além disso, ao incentivar escolhas mais conscientes e significativas, ele contribui para a preservação cultural e para o reconhecimento do valor estético e identitário presente em cada item raro.
 
 ## Referencias:
 ### https://www.gminsights.com/industry-analysis/antiques-and-collectibles-market?utm_source=chatgpt.com
