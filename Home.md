@@ -1,4 +1,4 @@
-## Bem vindo ao Antiquario D'ouro!
+# Bem vindo ao Antiquario D'ouro!
 
 # Sobre o nosso projeto:
 
